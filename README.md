@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Timothy Paul! 👋
 
-<!--
-**TimStephen909/TimStephen909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Chemical Engineering graduate
+📊 Currently pursuing a Master's in Data Science
+💻 Aspiring Data Analyst with an interest in turning data into meaningful insights.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Background in Chemical Engineering with experience in research and development.
+
+Currently developing my skills in data analytics and data science.
+
+Interested in exploring datasets, identifying trends, and communicating insights through data visualisation.
+
+Building practical projects to strengthen my analytical and technical skills.
+
+Technical Skills
+
+Programming: Python, SQL
+
+Data Analytics: Google BigQuery, Microsoft Excel
+
+Data Visualisation: Tableau
+
+Featured Project
+
+Bellabeat Fitbit Data Analysis – Google Data Analytics Capstone
+
+An end-to-end data analytics project exploring Fitbit activity and sleep patterns using SQL and Tableau.
+
+Currently Learning
+
+Python programming
+
+SQL and data analysis
+
+Data science and statistical concepts
+
+Career Interests
+
+Data Analytics | Data Science | Business Intelligence
